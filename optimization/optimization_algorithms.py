@@ -129,7 +129,7 @@ class Optimization_Algorithms():
                  power = power_jump
             )
             
-            if (utility_after - utility_before) < 0000.1:
+            if (utility_after - utility_before) < 0.0001:
                  return (toast_duration, wait_duration, power), utility_after
             
             power = power_jump
